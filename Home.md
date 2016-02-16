@@ -6,3 +6,10 @@ The Thermal stratification is a scientific concept used to refer to the phenomen
 * Metalimnion (or thermocline): middle layer that may change depth throughout the day.
 * Hypolimnion: the bottom layer.
 
+![](http://doriiie02.ifca.es/images/1.jpg)
+
+![](http://doriiie02.ifca.es/images/2.gif)
+
+![](http://doriiie02.ifca.es/images/3.png)
+
+![](http://doriiie02.ifca.es/images/4.png)
